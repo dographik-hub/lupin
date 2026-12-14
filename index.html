@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lupin · cours dans Paris, colorie la ville</title>
+<meta name="description" content="Lupin est une app iPhone de course à pied dans Paris : chaque rue courue se colore, chaque quartier se collectionne. Rejoins la bêta.">
+<meta property="og:title" content="Lupin · cours dans Paris, colorie la ville">
+<meta property="og:description" content="Chaque rue courue se colore, chaque quartier se collectionne. Rejoins la bêta.">
+<meta property="og:image" content="icon.png">
+<meta name="theme-color" content="#2B50FF">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <span class="app-icon"><img src="icon.png" alt=""></span>
+      Lupin
+    </a>
+    <div class="nav-links">
+      <a class="t" href="support.html">Support</a>
+      <a class="btn small" href="#beta">Rejoindre la bêta</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="pill">Bientôt sur iPhone</span>
+        <h1>Cours dans Paris,<br><span>colorie la ville.</span></h1>
+        <p class="lead">Lupin transforme tes courses en exploration. Chaque rue courue se colore sur la carte, chaque quartier traversé rejoint ta collection.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#beta">Rejoindre la bêta</a>
+          <span class="hero-note">Gratuit, places limitées</span>
+        </div>
+      </div>
+
+      <div class="map" aria-hidden="true">
+        <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <rect width="400" height="400" fill="#F7F9FF"/>
+          <!-- Seine -->
+          <path d="M-10 250 C 60 215, 120 205, 175 222 S 285 268, 410 205" fill="none" stroke="#D6E4FF" stroke-width="22" stroke-linecap="round"/>
+          <!-- rues non courues -->
+          <g fill="none" stroke="#E2E6F0" stroke-width="5" stroke-linecap="round">
+            <path d="M40 40 L 150 160 L 230 120 L 360 60"/>
+            <path d="M20 140 L 150 160 L 170 330"/>
+            <path d="M230 120 L 260 330"/>
+            <path d="M100 360 L 260 330 L 380 300"/>
+            <path d="M300 20 L 320 170 L 380 200"/>
+            <path d="M60 300 L 170 330"/>
+            <path d="M150 160 L 120 90 L 210 40"/>
+            <path d="M320 170 L 230 120"/>
+          </g>
+          <!-- rues courues : bleu cerclé de blanc -->
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M40 40 L 150 160 L 230 120 L 320 170 L 380 200" stroke="#fff" stroke-width="13"/>
+            <path d="M150 160 L 170 330 L 260 330" stroke="#fff" stroke-width="13"/>
+            <path d="M40 40 L 150 160 L 230 120 L 320 170 L 380 200" stroke="#2B50FF" stroke-width="7"/>
+            <path d="M150 160 L 170 330 L 260 330" stroke="#2B50FF" stroke-width="7"/>
+          </g>
+          <!-- lieux -->
+          <g>
+            <circle cx="230" cy="120" r="15" fill="#fff"/><circle cx="230" cy="120" r="10" fill="#F5B301"/>
+            <circle cx="170" cy="330" r="15" fill="#fff"/><circle cx="170" cy="330" r="10" fill="#2B50FF"/>
+            <circle cx="320" cy="170" r="15" fill="#fff"/><circle cx="320" cy="170" r="10" fill="#8B5CF6"/>
+            <circle cx="120" cy="90" r="13" fill="#fff" stroke="#E2E6F0" stroke-width="2"/>
+            <circle cx="260" cy="330" r="13" fill="#fff" stroke="#E2E6F0" stroke-width="2"/>
+          </g>
+        </svg>
+        <div class="chip a"><i style="background:#F5B301"></i><div>Nouvelle carte<small>Canal Saint-Martin, or</small></div></div>
+        <div class="chip b"><i style="background:#2B50FF"></i><div>+ 14 rues<small>courues aujourd'hui</small></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <section>
+    <div class="wrap">
+      <h2>Ta ville devient un jeu</h2>
+      <p class="sub">Tu cours comme d'habitude. Lupin s'occupe du reste : il lit ta course, colorie ton parcours et te révèle ce que tu as découvert.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg></div>
+          <h3>Colorie Paris</h3>
+          <p>Chaque rue que tu cours s'ajoute à ta carte. Rue après rue, tu vois ton Paris se dessiner.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 8l1.5 3 3 .4-2.2 2.1.5 3L12 15l-2.8 1.5.5-3L7.5 11.4l3-.4z"/></svg></div>
+          <h3>Collectionne les quartiers</h3>
+          <p>Traverse un quartier ou passe devant un monument pour gagner sa carte, du bronze au diamant.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.5"/></svg></div>
+          <h3>Trouve les Secrets</h3>
+          <p>Des Trésors cachés dans la ville, des Secrets à débloquer en une course, des Défis chaque lundi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2>Comment ça marche</h2>
+      <p class="sub">Pas besoin de changer tes habitudes ni ta montre.</p>
+      <div class="steps">
+        <div class="step"><h3>Connecte ton app de course</h3><p>Strava, ou Apple Santé si tu cours avec ton Apple Watch ou ton iPhone.</p></div>
+        <div class="step"><h3>Va courir dans Paris</h3><p>Avec la montre et l'app que tu utilises déjà. La marche compte aussi.</p></div>
+        <div class="step"><h3>Ouvre Lupin</h3><p>Ta course est rejouée sur la carte, et tu ouvres le paquet de cartes que tu as gagné.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BETA -->
+  <section id="beta" style="padding-top:0">
+    <div class="wrap">
+      <div class="beta">
+        <div>
+          <h2>Teste Lupin avant tout le monde</h2>
+          <p class="sub">On ouvre une petite bêta sur iPhone pour les coureurs à Paris. Laisse ton e-mail, on t'envoie l'invitation quand ta place est prête.</p>
+          <ul>
+            <li>Un iPhone et une course dans Paris de temps en temps</li>
+            <li>L'app TestFlight d'Apple pour installer la bêta</li>
+            <li>Tes retours, même courts, après quelques courses</li>
+          </ul>
+        </div>
+
+        <form id="beta-form" novalidate>
+          <label class="f">Prénom
+            <input type="text" name="prenom" autocomplete="given-name" required>
+          </label>
+          <label class="f">E-mail
+            <span class="hint">Celui de ton compte Apple, c'est là qu'arrivera l'invitation TestFlight.</span>
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <fieldset>
+            <legend>Avec quoi tu enregistres tes courses ?</legend>
+            <label class="opt"><input type="radio" name="app_de_course" value="Strava" required> Strava (avec une montre ou le téléphone)</label>
+            <label class="opt"><input type="radio" name="app_de_course" value="Apple Watch ou iPhone, sans Strava"> Apple Watch ou iPhone, sans Strava</label>
+            <label class="opt"><input type="radio" name="app_de_course" value="Autre"> Autre chose</label>
+          </fieldset>
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="consent">
+            <input type="checkbox" name="consentement" value="oui" required>
+            <span>J'accepte d'être contacté par e-mail au sujet de la bêta Lupin. Mes informations servent uniquement à ça et sont supprimées à la fin de la bêta (<a href="confidentialite.html#beta" style="color:inherit">en savoir plus</a>).</span>
+          </label>
+          <button class="btn" type="submit">Demander une place</button>
+          <div class="msg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Lupin, fait à Paris. Lit tes courses depuis Strava ou Apple Santé.</span>
+    <nav>
+      <a href="confidentialite.html">Confidentialité</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // ============ À CONFIGURER ============
+  // Colle ici l'adresse de ton formulaire Formspree (ex. "https://formspree.io/f/abcdwxyz").
+  const FORM_ENDPOINT = "";
+
+  const form = document.getElementById('beta-form');
+  const msg = form.querySelector('.msg');
+  const btn = form.querySelector('button[type=submit]');
+
+  function show(type, text){ msg.className = 'msg ' + type; msg.textContent = text; }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      const first = form.querySelector(':invalid');
+      if (first && first.name === 'email') show('err', "Vérifie ton e-mail, il semble incomplet.");
+      else if (first && first.name === 'app_de_course') show('err', "Dis-nous avec quoi tu enregistres tes courses.");
+      else if (first && first.name === 'consentement') show('err', "Coche la case pour qu'on puisse t'écrire.");
+      else show('err', "Il manque ton prénom.");
+      first && first.focus();
+      return;
+    }
+    if (!FORM_ENDPOINT) { show('err', "Le formulaire n'est pas encore branché. Reviens bientôt."); return; }
+
+    btn.disabled = true; btn.textContent = 'Envoi…';
+    try {
+      const res = await fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form)
+      });
+      if (!res.ok) throw new Error();
+      form.querySelectorAll('input:not([type=radio]):not([type=checkbox])').forEach(i => i.value = '');
+      form.querySelectorAll('input[type=radio],input[type=checkbox]').forEach(i => i.checked = false);
+      show('ok', "C'est noté. Tu recevras un e-mail d'Apple (TestFlight) quand ta place sera prête.");
+      btn.textContent = 'Demande envoyée';
+    } catch {
+      show('err', "L'envoi n'a pas marché. Réessaie dans un instant.");
+      btn.disabled = false; btn.textContent = 'Demander une place';
+    }
+  });
+</script>
+</body>
+</html>
