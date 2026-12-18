@@ -24,14 +24,18 @@
 
 <main class="page">
   <h1>Politique de confidentialité</h1>
-  <p class="date">Dernière mise à jour : 14 décembre 2026</p>
+  <p class="date">Dernière mise à jour : 18 décembre 2026</p>
 
   <div class="box">
-    <p><strong>En bref.</strong> Lupin lit tes courses pour colorier ta carte de Paris. Elles ne sont montrées qu'à toi, ne sont jamais revendues et ne servent jamais à entraîner une intelligence artificielle. Tu peux tout supprimer depuis l'app, à tout moment.</p>
+    <p><strong>En bref.</strong> Lupin lit tes courses pour colorier ta carte de Paris. Elles ne sont montrées qu'à toi, ne sont jamais revendues et ne servent jamais à entraîner une intelligence artificielle. Tu peux tout faire effacer, à tout moment.</p>
+  </div>
+
+  <div class="box">
+    <p><strong>Pendant la bêta.</strong> Lupin n'a pas encore de compte en ligne : ta progression (collection, XP, Pavés, réglages) reste sur ton iPhone. Supprimer l'app l'efface. La sauvegarde en ligne et la suppression du compte depuis l'app arriveront avant la sortie publique.</p>
   </div>
 
   <h2>Qui est responsable de tes données</h2>
-  <p>Lupin est une application éditée par Dorian Dowh, à Paris. Pour toute question sur tes données : <a href="mailto:do.graphik@gmail.com">do.graphik@gmail.com</a>.</p>
+  <p>Lupin est une application éditée par Dorian Michel, à Paris. Pour toute question sur tes données : <a href="mailto:do.graphik@gmail.com">do.graphik@gmail.com</a>.</p>
 
   <h2>Les données que Lupin lit</h2>
   <p>Avec ton accord, au moment où tu connectes ton app de course :</p>
@@ -39,8 +43,8 @@
     <li><strong>Depuis Strava</strong> : tes activités de course et de marche (date, heure, distance, durée) et leur tracé GPS.</li>
     <li><strong>Depuis Apple Santé</strong> : tes entraînements de course et de marche (date, heure, distance, durée) et leur itinéraire.</li>
   </ul>
-  <p>Lupin ne lit que les activités faites après la connexion. Il ne lit ni ton rythme cardiaque, ni ton poids, ni aucune autre donnée de santé.</p>
-  <p>Pour créer ton compte, Lupin utilise « Se connecter avec Apple ». Il reçoit un identifiant anonyme et, si tu choisis de le partager, ton prénom et ton e-mail (ou une adresse relais d'Apple).</p>
+  <p>Lupin compte seulement les activités faites après l'installation. À l'accueil, il peut lire ta dernière course pour te montrer comment ça marche, sans la compter. Il ne lit ni ton rythme cardiaque, ni ton poids, ni aucune autre donnée de santé.</p>
+  <p>Dans la bêta, l'écran de connexion avec Apple est une étape de démonstration : Lupin ne reçoit aucune donnée de ton compte Apple. La vraie connexion arrivera avant la sortie publique.</p>
 
   <h2>À quoi elles servent</h2>
   <p>Seulement à faire fonctionner ta carte et ta collection : colorier les rues que tu as courues, détecter les quartiers, monuments, Trésors et Secrets sur ton passage, et calculer tes Cartes, Trophées, Défis, XP et Pavés.</p>
@@ -55,32 +59,42 @@
   </ul>
 
   <h2>Où elles sont conservées</h2>
-  <p>Tes tracés restent sur ton iPhone. Ton compte et ta progression (collection, XP, Pavés, réglages) sont sauvegardés sur nos serveurs situés dans l'Union européenne, pour que tu les retrouves si tu changes de téléphone. L'accès à ton compte Strava est conservé de façon chiffrée sur ces serveurs, jamais dans l'app.</p>
-  <p>Nos prestataires techniques (hébergement du serveur) n'accèdent à tes données que pour faire tourner le service, sous contrat.</p>
+  <p>Tes courses, tes tracés et ta progression restent sur ton iPhone.</p>
+  <p>Si tu connectes Strava, l'accès à ton compte Strava est gardé dans ton iPhone et, chiffré, sur notre serveur situé dans l'Union européenne (Supabase). Ce serveur sert à recevoir l'alerte de Strava quand une nouvelle activité arrive, pour t'envoyer la notification « Course arrivée ». Il lit seulement le type de l'activité (course, marche ou vélo) pour ne pas te prévenir après un trajet à vélo. Il ne garde ni ta course, ni son tracé, ni sa distance. Il garde seulement de quoi ne pas t'envoyer deux fois la même notification, effacé sous 7 jours.</p>
+  <p>Pour te connaître sans compte, l'app crée sur ce serveur un identifiant anonyme, sans nom ni e-mail.</p>
 
   <h2>Statistiques d'usage</h2>
-  <p>Lupin mesure de façon anonyme l'usage de l'app (écrans ouverts, fonctions utilisées) pour l'améliorer. Ces mesures ne contiennent ni tes tracés ni ta position. Tu peux les couper dans Profil › Réglages.</p>
+  <p>Lupin mesure l'usage de l'app pour l'améliorer : écrans ouverts, boutons touchés, étapes de l'onboarding. Chaque iPhone a un identifiant tiré au hasard, sans ton nom ni ton e-mail. Ces mesures ne contiennent ni tes courses, ni tes tracés, ni ta position, ni les lieux que tu découvres. Elles sont envoyées à PostHog, hébergé dans l'Union européenne, et gardées un an au plus. Tu peux les couper à tout moment dans Profil › Réglages › Confidentialité, interrupteur « Statistiques d'usage ».</p>
+
+  <h2>Nos prestataires</h2>
+  <ul>
+    <li><strong>Supabase</strong> (serveur, Union européenne) : l'accès à Strava et l'identifiant anonyme.</li>
+    <li><strong>PostHog</strong> (statistiques d'usage, Union européenne).</li>
+    <li><strong>Apple</strong> : l'envoi des notifications.</li>
+    <li><strong>Strava</strong> : la lecture de tes activités, avec ton accord.</li>
+  </ul>
+  <p>Ils n'accèdent à tes données que pour faire tourner le service.</p>
 
   <h2>Se déconnecter et tout supprimer</h2>
   <ul>
     <li><strong>Déconnecter Strava</strong> : dans Profil › Réglages, ou directement dans Strava (Paramètres › Mes apps). Lupin cesse alors de lire tes activités et supprime son accès à ton compte Strava, ainsi que les données Strava qu'il a gardées.</li>
     <li><strong>Couper Apple Santé</strong> : dans l'app Réglages de ton iPhone › Santé › Accès aux données et appareils › Lupin.</li>
-    <li><strong>Supprimer ton compte</strong> : dans Profil › Réglages › Supprimer mon compte. Ton compte, ta progression et tous les accès sont effacés de nos serveurs. Tes courses restent dans Strava et Apple Santé.</li>
+    <li><strong>Supprimer tes données</strong> : pendant la bêta, supprime l'app (tout ce qui est sur ton iPhone est effacé), puis écris-nous à <a href="mailto:do.graphik@gmail.com">do.graphik@gmail.com</a> pour que l'on efface l'identifiant anonyme et l'accès Strava gardés sur le serveur. La suppression depuis l'app arrivera avant la sortie publique.</li>
     <li><strong>Supprimer l'app</strong> efface tout ce qui est sur ton iPhone.</li>
   </ul>
   <p>Tu peux aussi nous écrire à <a href="mailto:do.graphik@gmail.com">do.graphik@gmail.com</a> pour demander la suppression.</p>
 
   <h2>Combien de temps</h2>
-  <p>Tes données sont gardées tant que ton compte existe. Elles sont effacées quand tu supprimes ton compte ou quand tu déconnectes la source concernée.</p>
+  <p>Ce qui est sur ton iPhone y reste jusqu'à ce que tu supprimes l'app. Sur le serveur, l'accès Strava est effacé quand tu déconnectes Strava ou que tu nous le demandes ; les données anti-doublon des notifications sont effacées sous 7 jours. Les statistiques d'usage sont gardées un an au plus.</p>
 
   <h2 id="beta">Inscription à la bêta</h2>
-  <p>Le formulaire de la bêta collecte ton prénom, ton e-mail et l'app que tu utilises pour courir. Ces informations servent uniquement à t'inviter sur TestFlight et à te contacter au sujet de la bêta. Elles sont transmises par un service de formulaires (Formspree) et supprimées à la fin de la bêta.</p>
+  <p>Le formulaire de la bêta collecte ton prénom, ton e-mail et l'app que tu utilises pour courir, uniquement pour t'inviter sur TestFlight. Ces informations sont supprimées à la fin de la bêta.</p>
 
   <h2>Tes droits</h2>
   <p>Tu peux demander à consulter, corriger, exporter ou supprimer tes données, et t'opposer à leur utilisation, en écrivant à <a href="mailto:do.graphik@gmail.com">do.graphik@gmail.com</a>. Si tu estimes que tes droits ne sont pas respectés, tu peux saisir la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
 
   <h2>Changements</h2>
-  <p>Si cette politique change, la date en haut de la page est mise à jour, et l'app te prévient pour tout changement important.</p>
+  <p>Si cette politique change, la date en haut de la page est mise à jour, et on te prévient par e-mail pour tout changement important.</p>
 </main>
 
 <footer>
